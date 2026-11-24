@@ -1,5 +1,14 @@
 <!-- markdownlint-disable MD033 MD041 -->
 
+> [!IMPORTANT]
+> **This repository has moved.** `wechaty-grpc` is now developed in the Wechaty monorepo at
+> [`packages/wechaty-grpc`](https://github.com/wechaty/wechaty/tree/main/packages/wechaty-grpc),
+> with its full history ([wechaty/wechaty#3054](https://github.com/wechaty/wechaty/issues/3054)).
+> Please open issues and pull requests in [wechaty/wechaty](https://github.com/wechaty/wechaty).
+> The other-language packages (Go, Java, PHP, Python, C#) are paused until the protocol
+> freezes at 2.0.0 ([wechaty/wechaty#3053](https://github.com/wechaty/wechaty/issues/3053)).
+> This repository is archived and read-only.
+
 <div align="center">
 <img src="docs/images/wechaty-grpc-logo.svg" width="400" />
 <br />
